@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build
+dist/
+
+# IDE
+.vscode/
+.idea/
